@@ -1,0 +1,27 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:31:33,323 [    INFO] Validating 1 file
+2026-12-21 20:31:48,602 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:31:59,362 [    INFO] [1/1] sub-546513/sub-546513_ecephys.nwb: 261 issues
+2026-12-21 20:31:59,756 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 262
+By severity:
+  ERROR: 1
+  WARNING: 260
+  INFO: 1
+By validator:
+  nwbinspector: 261
+  dandi: 1
+By standard:
+  N/A: 261
+  DANDI-LAYOUT: 1
+2026-12-21 20:31:59,756 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.31.30Z-3991.log
+2026-12-21 20:32:00,614 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.32.00Z-4668.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
